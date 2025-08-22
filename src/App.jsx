@@ -70,7 +70,7 @@ function App() {
       title: "Arts & Festivals",
       content: "Music, performing arts, and community festivals.",
       description:
-        "Canada has a thriving music scene, renowned rock bands and solo artists, and government-supported festivals. Examples: Neil Young, Bryan Adams, Leonard Cohen, Joni Mitchell.",
+        "Canada has a lively music scene, renowned rock bands and solo artists, and government-supported festivals. Examples: Neil Young, Bryan Adams, Leonard Cohen, Joni Mitchell.",
       images: [
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQgVzOQRgP23voB8RgdfqauoxtZIdPSL0RQ&s",
         "https://images.squarespace-cdn.com/content/v1/50e1b9c6e4b015296ce398f6/1587746330846-X1TQQ2ENNU7FVX8IR6MT/grandstand+show.jpeg"
