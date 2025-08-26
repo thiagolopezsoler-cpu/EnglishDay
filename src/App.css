@@ -319,3 +319,8 @@ body {
 .card, .rosco-letter, .btn, .place-card, .fact-card {
   user-select: none;
 }
+
+html {
+  zoom: 1.5; /* 150% */
+}
+
