@@ -163,3 +163,30 @@ button {
 button:hover {
   background: var(--primary-hover);
 }
+/* =========================
+   INTRO
+   ========================= */
+.intro {
+  display: flex;
+  justify-content: center;   /* centra horizontalmente */
+  align-items: center;       /* alinea verticalmente */
+  gap: 3rem;                 /* espacio entre texto e imagen */
+  margin-top: 3rem;
+  flex-wrap: wrap;           /* en pantallas chicas se apilan */
+  text-align: left;
+}
+
+.intro h1 {
+  font-size: 4rem;           /* texto grande */
+  font-weight: bold;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.intro img {
+  width: 420px;              /* imagen grande */
+  max-width: 100%;           /* evita que se desborde en móviles */
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
