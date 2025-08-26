@@ -15,36 +15,36 @@ function normalizeAnswer(s = "") {
 function buildQuestionsPool() {
   return {
     A: [
-      { q: "Hoja que aparece en la bandera de Canadá (en español)", a: "Arce" },
-      { q: "Provincia con capital St. John's (pista: es una isla)", a: "Terranova" },
+      { q: "Leaf appearing on the Canadian flag", a: "Arce" },
+      { q: "Province with capital St. John's (hint: it's an island)", a: "Terranova" },
     ],
-    B: [{ q: "Parque nacional en Alberta famoso por sus lagos turquesa", a: "Banff" }],
+    B: [{ q: "National park in Alberta famous for its turquoise lakes", a: "Banff" }],
     C: [
-      { q: "Capital de Canadá", a: "Ottawa" },
-      { q: "Torre famosa en Toronto", a: "CN Tower" },
+      { q: "Capital of Canada", a: "Ottawa" },
+      { q: "Famous tower in Toronto", a: "CN Tower" },
     ],
-    D: [{ q: "Cantante canadiense de 'Hotline Bling'", a: "Drake" }],
-    E: [{ q: "Idioma oficial junto al inglés", a: "Francés" }],
-    F: [{ q: "Bahía con las mareas más altas del mundo (en inglés)", a: "Bay of Fundy" }],
+    D: [{ q: "Canadian singer of 'Hotline Bling'", a: "Drake" }],
+    E: [{ q: "Official language along with English", a: "Francés" }],
+    F: [{ q: "Bay with the highest tides in the world", a: "Bay of Fundy" }],
     G: [
-      { q: "Cadena montañosa donde están Banff y Jasper (en inglés)", a: "Rocky Mountains" },
-      { q: "Tipo de gobierno: monarquía constitucional y ________ parlamentaria", a: "democracia" },
+      { q: "Mountain range where Banff and Jasper are located", a: "Rocky Mountains" },
+      { q: "Type of government: constitutional monarchy and ________ parliamentary", a: "democracia" },
     ],
-    H: [{ q: "Actor cómico de 'La Máscara' nacido en Newmarket, Ontario: Jim ______", a: "Carrey" }],
-    I: [{ q: "Ingeniería, salud y TI son sectores de empleo muy ______ en Canadá", a: "demandados" }],
-    J: [{ q: "Parque nacional grande en las Rocosas canadienses: empieza con J", a: "Jasper" }],
-    L: [{ q: "Cantautor de 'Hallelujah': Leonard _____", a: "Cohen" }],
+    H: [{ q: "Comedian from 'The Mask' born in Newmarket, Ontario: Jim ______", a: "Carrey" }],
+    I: [{ q: "Engineering, health, and IT are highly ______ employment sectors in Canada", a: "demandados" }],
+    J: [{ q: "Large national park in the Canadian Rockies: starts with J", a: "Jasper" }],
+    L: [{ q: "Singer-songwriter of 'Hallelujah': Leonard _____", a: "Cohen" }],
     N: [
-      { q: "Bahía conocida por tener las mareas más altas del mundo", a: "Bay of Fundy" },
-      { q: "Provincia con la ciudad de Halifax (Nueva ______)", a: "Escocia" },
+      { q: "Bay known for having the highest tides in the world", a: "Bay of Fundy" },
+      { q: "Province with the city of Halifax (New ______)", a: "Escocia" },
     ],
-    O: [{ q: "Capital de Canadá que empieza con O", a: "Ottawa" }],
-    P: [{ q: "Parque nacional donde está el Lago Louise", a: "Banff" }],
-    Q: [{ q: "Ciudad histórica fundada por Champlain en 1608: ______ City", a: "Quebec" }],
-    R: [{ q: "Cantante canadiense de 'Old Man' y 'Harvest Moon': Neil _____", a: "Young" }],
-    S: [{ q: "Estadio/Torre icónica de Toronto (abreviatura y dos letras)", a: "CN Tower" }],
-    T: [{ q: "Ciudad más poblada de Canadá", a: "Toronto" }],
-    V: [{ q: "Provincia donde está Banff y Calgary", a: "Alberta" }], // (extra)
+    O: [{ q: "Capital of Canada starting with O", a: "Ottawa" }],
+    P: [{ q: "National park where Lake Louise is located", a: "Banff" }],
+    Q: [{ q: "Historic city founded by Champlain in 1608: ______ City", a: "Quebec" }],
+    R: [{ q: "Canadian singer of 'Old Man' and 'Harvest Moon': Neil _____", a: "Young" }],
+    S: [{ q: "Iconic stadium/tower in Toronto (abbreviation, two letters)", a: "CN Tower" }],
+    T: [{ q: "Most populous city in Canada", a: "Toronto" }],
+    V: [{ q: "Province where Banff and Calgary are located", a: "Alberta" }],
   };
 }
 
@@ -164,7 +164,7 @@ function Pasapalabra({ onBack }) {
         <button className="btn ghost" onClick={onBack}>
           ⬅ Back
         </button>
-        <h2>Pasapalabra (Canadá)</h2>
+        <h2>Pasapalabra (Canada)</h2>
         <div style={{ width: 56 }} />
       </div>
 
@@ -194,43 +194,43 @@ function Pasapalabra({ onBack }) {
                 autoFocus
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Escribí tu respuesta y presioná Enter"
+                placeholder="Type your answer and press Enter"
               />
               <div className="answer-actions">
                 <button type="submit" className="btn primary">
-                  Enviar
+                  Submit
                 </button>
                 <button type="button" className="btn" onClick={handlePass}>
-                  Pasar
+                  Pass
                 </button>
                 <button
                   type="button"
                   className="btn warn"
                   onClick={() => revealAnswer(currentIndex)}
                 >
-                  Revelar
+                  Reveal
                 </button>
               </div>
             </form>
           </div>
 
           <div className="game-stats">
-            <p>Correctas: {stats.correct}</p>
-            <p>Incorrectas: {stats.wrong}</p>
-            <p>Pendientes: {rosco.filter((r) => r.status === "pending").length}</p>
+            <p>Correct: {stats.correct}</p>
+            <p>Wrong: {stats.wrong}</p>
+            <p>Pending: {rosco.filter((r) => r.status === "pending").length}</p>
           </div>
         </div>
       )}
 
       {allDone && (
         <div className="end-card">
-          <h3>¡Juego terminado!</h3>
+          <h3>Game Over!</h3>
           <p>
-            Correctas: <b>{stats.correct}</b> &nbsp;—&nbsp; Incorrectas:{" "}
+            Correct: <b>{stats.correct}</b> &nbsp;—&nbsp; Wrong:{" "}
             <b>{stats.wrong}</b>
           </p>
           <button className="btn primary" onClick={startGame}>
-            Jugar de nuevo
+            Play Again
           </button>
         </div>
       )}
@@ -239,7 +239,7 @@ function Pasapalabra({ onBack }) {
 }
 
 /* ----------------------------
-   App principal (Intro/Facts/Places/Juego)
+   App principal (Intro/Facts/Places/Game)
 ----------------------------- */
 function App() {
   const [side, setSide] = useState("intro"); // intro | facts | places | game
@@ -394,7 +394,7 @@ function App() {
         <div className="logo-nav">
           <img
             src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Canada_%283-2%29.svg/1200px-Flag_of_Canada_%283-2%29.svg.png"
-            alt="Bandera de Canadá"
+            alt="Flag of Canada"
           />
           <h1>Canada</h1>
 
@@ -419,10 +419,10 @@ function App() {
       {side === "intro" && (
         <div className="principal">
           <div className="intro-container">
-            <h1>Bienvenido a Canadá</h1>
+            <h1>Welcome to Canada</h1>
             <img
               src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkZuweDRuNEBeoh5AYOkKqZMnOgDwF7INrSQ&s"
-              alt="Paisaje de Canadá"
+              alt="Canadian Landscape"
             />
           </div>
         </div>
@@ -518,11 +518,7 @@ function App() {
       )}
 
       {/* GAME */}
-      {side === "game" && (
-        <main className="principal">
-          <Pasapalabra onBack={() => changeSide("intro")} />
-        </main>
-      )}
+      {side === "game" && <Pasapalabra onBack={() => changeSide("intro")} />}
     </>
   );
 }

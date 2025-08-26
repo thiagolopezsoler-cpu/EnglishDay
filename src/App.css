@@ -300,3 +300,22 @@ body {
   .rosco { grid-template-columns: repeat(auto-fit, minmax(32px, 36px)); gap: 6px; }
   .rosco-letter { width: 36px; height: 36px; }
 }
+.gallery img {
+  max-height: 240px;
+  object-fit: cover;
+}
+
+.place-card img, .fact-card img {
+  max-height: 180px;
+  object-fit: cover;
+}
+.card, .rosco-letter, .btn, .place-card, .fact-card {
+  user-select: none; /* que no se seleccione texto al tocar */
+  caret-color: transparent; /* esconde la barra de escritura */
+}
+*:not(input):not(textarea) {
+  caret-color: transparent !important;
+}
+.card, .rosco-letter, .btn, .place-card, .fact-card {
+  user-select: none;
+}
