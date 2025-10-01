@@ -297,7 +297,7 @@ function App() {
       ],
       images: [
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1bpgmbBm9gYuOgGFO3v7DXqtcFlHaYR4aSw&s",
-         "https://www.shutterstock.com/shutterstock/photos/278364995/display_1500/stock-vector-canada-political-map-with-capital-ottawa-national-borders-important-cities-rivers-and-lakes-278364995.jpg"
+        "https://www.shutterstock.com/shutterstock/photos/278364995/display_1500/stock-vector-canada-political-map-with-capital-ottawa-national-borders-important-cities-rivers-and-lakes-278364995.jpg"
       ],
     },
     {
