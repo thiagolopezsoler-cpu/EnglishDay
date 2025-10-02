@@ -317,7 +317,7 @@ function App() {
       title: "Niagara Falls",
       img: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/a3/8b/5f/niagara-falls.jpg?w=900&h=-1&s=1",
       description:
-        "Niagara Falls is one of the most famous natural wonders in the world, located on the border between Canada and the United States.",
+        "A natural wonder with one of the most famous waterfalls in the world, located on the border between Canada & the United States.",
       images: [
         "https://tnphotos.s3.ca-central-1.amazonaws.com/uploads/2017/11/Niagara-Falls-Illumination-and-Fireworks-e1708469709625.jpg",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXJfjqr5tr1GyzzwVGU1_kvNmoO6btfJJLlw&s",
@@ -328,7 +328,8 @@ function App() {
       title: "Banff National Park",
       img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3JoubbsPdIiIyv1aV8ehDF9K0kzG0xR1Tw&s",
       description:
-        "Banff National Park, in Alberta, is the first national park of Canada and part of the Rocky Mountains.",
+        "Banff National Park, in Alberta, is the first national park of Canada and part of the Rocky Mountains. Lake Louise: Is a famous glacier-fed lake located in Banff National Park, Alberta. It has turquoise-colored waters surrounded by high mountains.",
+        
       images: [
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNtpgOGcvNkYh0CGxvMSrHWtcNH62sUvvSAA&s",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3JoubbsPdIiIyv1aV8ehDF9K0kzG0xR1Tw&s",
@@ -349,7 +350,7 @@ function App() {
     {
       title: "Bay of Fundy",
       img: "https://www.bayoffundy.com/assets/walking-ocean-floor.jpg",
-      description: "The Bay of Fundy is known for having the highest tides in the world.",
+      description: "Famous for having the highest tides in the world, located between New Brunswick and Nova Scotia.",
       images: [
         "https://imageio.forbes.com/specials-images/imageserve/678998f4e4255496a03693fb/Bay-of-Fundy-Flower-Pot/0x0.jpg?format=jpg&width=960",
         "https://s3.amazonaws.com/iexplore_web/images/assets/000/001/822/original/Rochers_Hopewell_Rocks_at_night.jpg?1436889244",
@@ -371,11 +372,22 @@ function App() {
       title: "Toronto",
       img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zjjfaGH1sy0yNozYmLIMBp3s7F-P1clhvA&s",
       description:
-        "Toronto is Canada’s largest city, famous for the CN Tower, multicultural neighborhoods, art, music, and sports.",
+        "It is the largest city in Canada and the capital of Ontario. It is a multicultural city.",
       images: [
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFddBURsc2dgc3SFiUUtmrpDLNo2qAxnwuA&s",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSRbZVajRZM2nN40SYakceKuQDK3ECyQo7dw&s",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXsXymei5QhIXN97-wwNiPjSuNfdeaudCTkg&s",
+      ],
+    },
+    {
+      title: "Ottawa",
+      img: "https://images.gostudy.com.au/w:1258/h:833/q:mauto/f:best/https://www.gostudycanada.com/wp-content/uploads/2021/02/iStock-472209533.jpg",
+      description:
+        "Canada’s capital city, with historic landmarks like Parliament Hill.",
+      images: [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk2lvoAvrl6CHMb0x6WuEB_DmzGLOR7KSiTQ&s",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/cf/57/e4/rideau-canal-skateway.jpg?w=600&h=-1&s=1",
+        "https://guias-viajar.com/wp-content/uploads/2014/07/Fotos-Canada-Ottawa-002-2.jpg",
       ],
     },
   ];
